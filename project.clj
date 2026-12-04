@@ -1,4 +1,4 @@
-(defproject metosin/ring-swagger-ui "5.35.0"
+(defproject metosin/ring-swagger-ui "5.36.0"
   :description "Swagger UI for Ring apps"
   :url "https://github.com/metosin/ring-swagger-ui"
   :license {:name "Eclipse Public License"
